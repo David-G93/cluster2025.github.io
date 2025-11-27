@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Taller práctico de Desarrollo Web: HTML, CSS y Flexbox. Ejemplos y ejercicios." />
+    <title>Taller de Desarrollo Web — Flexbox</title>
+    <link rel="stylesheet" href="css/estilos.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Saltar al contenido</a>
+
+    <div class="container">
+
+      <!-- NAVBAR -->
+      <header class="navbar" role="banner">
+        <div class="nav-top">
+          <div class="brand">
+            <div class="logo">DW</div>
+            <span>Desarrollo Web</span>
+          </div>
+        </div>
+
+        <button class="nav-toggle" aria-controls="menu" aria-expanded="false" aria-label="Mostrar menú">
+          ☰
+        </button>
+
+        <nav id="menu" class="nav-links" role="navigation" aria-label="Menú principal">
+          <a href="#inicio">Inicio</a>
+          <a href="#recursos">Recursos</a>
+          <a href="#proyectos">Proyectos</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+
+        <form class="nav-search" role="search" action="#" method="get">
+          <label for="q" class="sr-only">Buscar</label>
+          <input id="q" name="q" type="search" placeholder="Buscar contenidos..." />
+          <button type="submit">Buscar</button>
+        </form>
+      </header>
+
+      <main id="main">
+        <!-- HERO -->
+        <section class="hero" aria-labelledby="hero-title">
+          <div>
+            <h1 id="hero-title">Bienvenidos al Taller</h1>
+            <p>Hoy aplicamos Flexbox para armar un layout moderno: navbar, tarjetas y footer.</p>
+          </div>
+          <div class="cta">
+            <button class="btn">Empezar</button>
+            <button class="btn alt">Ver ejemplos</button>
+          </div>
+        </section>
+
+        <!-- SECTION (3 tarjetas) -->
+        <section class="section" id="recursos">
+          <h2>Recursos y prácticas</h2>
+          <div class="three">
+            <article class="card card--third">
+              <h3>Navbar flexible</h3>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae soluta hic qui, animi libero placeat.</p>
+            </article>
+
+            <article class="card card--third">
+              <h3>Cards fluidas</h3>
+              <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Esse, et? Omnis nemo praesentium aperiam accusantium.</p>
+            </article>
+
+            <article class="card card--third">
+              <h3>Wrap y gap</h3>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur neque ipsa quo sed eius fugiat animi dolorem quidem mollitia.</p>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <!-- FOOTER -->
+      <footer class="footer" id="contacto" role="contentinfo">
+        <div class="footer-grid">
+          <div class="col">
+            <h4>Sobre el curso</h4>
+            <p>HTML, CSS y JS desde cero con prácticas reales y enfoque en proyectos.</p>
+          </div>
+          <div class="col">
+            <h4>Enlaces útiles</h4>
+            <a href="#inicio">Inicio</a><br />
+            <a href="#recursos">Recursos</a><br />
+            <a href="#proyectos">Proyectos</a>
+          </div>
+          <div class="col">
+            <h4>Contacto</h4>
+            <p>consultas@tallerweb.com</p>
+            <p>La Rioja, AR</p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2025 Taller de Desarrollo Web</span>
+          <span>Hecho con Flexbox</span>
+        </div>
+      </footer>
+
+    </div>
+
+    <script>
+      // Pequeño script para abrir/cerrar el menú en pantallas pequeñas
+      document.addEventListener('DOMContentLoaded', function () {
+        var toggle = document.querySelector('.nav-toggle');
+        var nav = document.querySelector('.nav-links');
+        toggle.addEventListener('click', function () {
+          nav.classList.toggle('open');
+          var expanded = nav.classList.contains('open');
+          toggle.setAttribute('aria-expanded', expanded);
+        });
+      });
+    </script>
+  </body>
+</html>
+
+    </body>
+</html>
